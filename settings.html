@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinSet | Settings</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<h2 class="logo"><span>F</span> FinSet</h2>
+<nav>
+<a href="index.html" data-page="index.html">▦ Dashboard</a>
+<a href="transactions.html" data-page="transactions.html">▤ Transactions</a>
+<a href="wallet.html" data-page="wallet.html">▱ Wallet</a>
+<a href="goals.html" data-page="goals.html">◎ Goals</a>
+<a href="budget.html" data-page="budget.html">◉ Budget</a>
+<a href="analytics.html" data-page="analytics.html">▥ Analytics</a>
+<a href="settings.html" data-page="settings.html">⚙ Settings</a>
+</nav>
+<div class="sidebar-bottom">
+<a href="help.html">ⓘ Help</a>
+<button id="themeToggle">☼ / ☾ Change Theme</button>
+</div>
+</aside>
+
+<main class="main-content">
+<header class="header">
+<div>
+<p class="welcome">PERSONAL PREFERENCES</p>
+<h1>Settings</h1>
+<p class="subtitle">Customize your FinSet application.</p>
+</div>
+</header>
+
+<div class="panel settings-panel">
+<h3>Appearance Settings</h3>
+<p>Choose your preferred application theme.</p>
+<button class="add-btn" id="settingsTheme">Change Theme</button>
+</div>
+
+<div class="panel settings-panel">
+<h3>Export Transactions</h3>
+<p>Download all your financial records as a CSV file.</p>
+<button class="add-btn" id="exportCSV">Export CSV</button>
+</div>
+
+<div class="panel settings-panel">
+<h3>Data Management</h3>
+<p>Clear all transaction records stored in this browser.</p>
+<button class="delete-all-btn" id="clearData">Clear All Transactions</button>
+</div>
+</main>
+</div>
+</body>
+</html>

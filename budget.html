@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinSet | Budget</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<h2 class="logo"><span>F</span> FinSet</h2>
+<nav>
+<a href="index.html" data-page="index.html">▦ Dashboard</a>
+<a href="transactions.html" data-page="transactions.html">▤ Transactions</a>
+<a href="wallet.html" data-page="wallet.html">▱ Wallet</a>
+<a href="goals.html" data-page="goals.html">◎ Goals</a>
+<a href="budget.html" data-page="budget.html">◉ Budget</a>
+<a href="analytics.html" data-page="analytics.html">▥ Analytics</a>
+<a href="settings.html" data-page="settings.html">⚙ Settings</a>
+</nav>
+<div class="sidebar-bottom">
+<a href="help.html">ⓘ Help</a>
+<button id="themeToggle">☼ / ☾ Change Theme</button>
+</div>
+</aside>
+
+<main class="main-content">
+<header class="header">
+<div><p class="welcome">EXPENSE MANAGEMENT</p><h1>My Budget</h1><p class="subtitle">Understand where your money goes.</p></div>
+</header>
+
+<div class="summary">
+<div class="card"><h3>Total Expenses</h3><h2 id="budgetTotal">₹0.00</h2></div>
+<div class="card"><h3>Expense Categories</h3><h2 id="budgetCategories">0</h2></div>
+</div>
+
+<div class="panel">
+<h3>Category-wise Expenses</h3>
+<p class="muted">Your spending distribution by category.</p>
+<div id="budgetList"></div>
+</div>
+</main>
+</div>
+</body>
+</html>

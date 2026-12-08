@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinSet | Transactions</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<h2 class="logo"><span>F</span> FinSet</h2>
+<nav>
+<a href="index.html" data-page="index.html">▦ Dashboard</a>
+<a href="transactions.html" data-page="transactions.html">▤ Transactions</a>
+<a href="wallet.html" data-page="wallet.html">▱ Wallet</a>
+<a href="goals.html" data-page="goals.html">◎ Goals</a>
+<a href="budget.html" data-page="budget.html">◉ Budget</a>
+<a href="analytics.html" data-page="analytics.html">▥ Analytics</a>
+<a href="settings.html" data-page="settings.html">⚙ Settings</a>
+</nav>
+<div class="sidebar-bottom">
+<a href="help.html">ⓘ Help</a>
+<button id="themeToggle">☼ / ☾ Change Theme</button>
+</div>
+</aside>
+
+<main class="main-content">
+<header class="header">
+<div>
+<p class="welcome">MONEY MANAGEMENT</p>
+<h1>Transactions</h1>
+<p class="subtitle">Manage your income and expenses.</p>
+</div>
+</header>
+
+<div class="summary">
+<div class="card"><h3>Total Income</h3><h2 id="income">₹0.00</h2></div>
+<div class="card"><h3>Total Expenses</h3><h2 id="expense">₹0.00</h2></div>
+<div class="card"><h3>Balance</h3><h2 id="balance">₹0.00</h2></div>
+</div>
+
+<div class="panel">
+<div class="section-heading">
+<div><h3>All Transactions</h3><p class="muted">View and manage your records.</p></div>
+<button class="add-btn" id="showForm">+ Add Transaction</button>
+</div>
+
+<form id="transactionForm" class="form hidden">
+<div>
+<label for="description">Description</label>
+<input id="description" type="text" placeholder="Enter description" required>
+</div>
+<div>
+<label for="amount">Amount (₹)</label>
+<input id="amount" type="number" min="0.01" step="0.01" placeholder="Enter amount" required>
+</div>
+<div>
+<label for="type">Transaction Type</label>
+<select id="type">
+<option value="income">Income</option>
+<option value="expense">Expense</option>
+</select>
+</div>
+<div>
+<label for="category">Category</label>
+<select id="category">
+<option value="Salary">Salary</option>
+<option value="Food">Food</option>
+<option value="Travel">Travel</option>
+<option value="Shopping">Shopping</option>
+<option value="Education">Education</option>
+<option value="Bills">Bills</option>
+<option value="Entertainment">Entertainment</option>
+<option value="Other">Other</option>
+</select>
+</div>
+<div>
+<label for="date">Date</label>
+<input id="date" type="date" required>
+</div>
+<button type="submit" class="add-btn" id="saveButton">Save Transaction</button>
+<button type="button" class="cancel-btn" id="cancelForm">Cancel</button>
+</form>
+
+<div class="table-container">
+<table>
+<thead>
+<tr><th>Date</th><th>Description</th><th>Amount</th><th>Type</th><th>Category</th><th>Actions</th></tr>
+</thead>
+<tbody id="transactionList"></tbody>
+</table>
+</div>
+<p id="emptyState" class="empty">No transactions found. Add your first transaction!</p>
+<p id="count" class="count">0 transactions</p>
+</div>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinSet | Analytics</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<h2 class="logo"><span>F</span> FinSet</h2>
+<nav>
+<a href="index.html" data-page="index.html">▦ Dashboard</a>
+<a href="transactions.html" data-page="transactions.html">▤ Transactions</a>
+<a href="wallet.html" data-page="wallet.html">▱ Wallet</a>
+<a href="goals.html" data-page="goals.html">◎ Goals</a>
+<a href="budget.html" data-page="budget.html">◉ Budget</a>
+<a href="analytics.html" data-page="analytics.html">▥ Analytics</a>
+<a href="settings.html" data-page="settings.html">⚙ Settings</a>
+</nav>
+<div class="sidebar-bottom">
+<a href="help.html">ⓘ Help</a>
+<button id="themeToggle">☼ / ☾ Change Theme</button>
+</div>
+</aside>
+
+<main class="main-content">
+<header class="header">
+<div>
+<p class="welcome">FINANCIAL INSIGHTS</p>
+<h1>Analytics</h1>
+<p class="subtitle">Analyze your income and expenses.</p>
+</div>
+</header>
+
+<div class="summary">
+<div class="card"><h3>Total Income</h3><h2 id="analyticsIncome">₹0.00</h2></div>
+<div class="card"><h3>Total Expenses</h3><h2 id="analyticsExpense">₹0.00</h2></div>
+<div class="card"><h3>Net Balance</h3><h2 id="analyticsBalance">₹0.00</h2></div>
+</div>
+
+<div class="panel">
+<h3>Monthly Money Flow</h3>
+<p class="muted">Income and expense comparison for this year.</p>
+<div class="chart" id="chart"></div>
+<div class="legend"><span>🟣 Income</span><span>🟪 Expense</span></div>
+</div>
+
+<div class="panel">
+<h3>Financial Analysis</h3>
+<p id="analyticsMessage" class="muted">Add transactions to view your analysis.</p>
+</div>
+</main>
+</div>
+</body>
+</html>

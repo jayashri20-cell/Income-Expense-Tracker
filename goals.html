@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinSet | Goals</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<h2 class="logo"><span>F</span> FinSet</h2>
+<nav>
+<a href="index.html" data-page="index.html">▦ Dashboard</a>
+<a href="transactions.html" data-page="transactions.html">▤ Transactions</a>
+<a href="wallet.html" data-page="wallet.html">▱ Wallet</a>
+<a href="goals.html" data-page="goals.html">◎ Goals</a>
+<a href="budget.html" data-page="budget.html">◉ Budget</a>
+<a href="analytics.html" data-page="analytics.html">▥ Analytics</a>
+<a href="settings.html" data-page="settings.html">⚙ Settings</a>
+</nav>
+<div class="sidebar-bottom">
+<a href="help.html">ⓘ Help</a>
+<button id="themeToggle">☼ / ☾ Change Theme</button>
+</div>
+</aside>
+
+<main class="main-content">
+<header class="header">
+<div><p class="welcome">FINANCIAL PLANNING</p><h1>Saving Goals</h1><p class="subtitle">Plan your savings and achieve your targets.</p></div>
+</header>
+
+<div class="panel goal-panel">
+<h3>My Savings Goal</h3>
+<p class="muted">Track your current savings progress.</p>
+
+<div class="goal-info">
+<strong>Current Savings</strong>
+<strong id="goalAmount">₹0.00</strong>
+</div>
+
+<div class="progress"><div id="progressBar"></div></div>
+<p id="goalPercent" class="muted">0% completed</p>
+
+<div class="goal-setting">
+<label for="goalTarget">Enter your savings target (₹)</label>
+<input type="number" id="goalTarget" min="1" placeholder="Example: 50000">
+<button class="add-btn" id="saveGoal">Save Goal</button>
+</div>
+</div>
+
+<div class="panel">
+<h3>Saving Tips</h3>
+<p class="muted">Record your income and expenses regularly to monitor your savings progress.</p>
+</div>
+</main>
+</div>
+</body>
+</html>
